@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://cortelyouroadradio.com/mixes</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -59,6 +59,20 @@
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cortelyouroadradio.com/mix/velvet-frequencies-alternative-rnb-mix</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5lO7H2roamQ/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Velvet Frequencies: Alternative R&amp;B Mix</video:title>
+      <video:description>Alternative R&amp;B and neo-soul DJ mix: Erykah Badu, Jhené Aiko, Mariah Carey, Fridayy and more. 27 minutes of warm late-night grooves.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5lO7H2roamQ</video:player_loc>
+      <video:duration>1653</video:duration>
+      <video:publication_date>2026-11-27T04:53:02-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://cortelyouroadradio.com/mix/soul-after-dark-rnb-hip-hop-mix</loc>

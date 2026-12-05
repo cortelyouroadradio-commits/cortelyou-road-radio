@@ -3,6 +3,39 @@
   "channel": "https://www.youtube.com/@CortelyouRoadRadio",
   "mixes": [
     {
+      "id": "5lO7H2roamQ",
+      "title": "Velvet Frequencies: Alternative R&B Mix",
+      "genre": "Alternative R&B",
+      "blurb": "Twenty-seven minutes of late-night alternative R&B. Erykah Badu and The Alchemist open the door, Jhené Aiko and Mariah Carey carry the middle, and Fridayy closes it out. Seventeen tracks of smoky soul, smooth vocals and hip-hop-flavored remixes, blended end to end, no dead air.",
+      "chips": [
+        "Erykah Badu",
+        "Jhené Aiko",
+        "Mariah Carey",
+        "Fridayy"
+      ],
+      "alt": "Velvet Frequencies — alternative R&B and neo-soul DJ mix from Cortelyou Road Radio",
+      "dur": "27:33",
+      "slug": "velvet-frequencies-alternative-rnb-mix",
+      "seoTitle": "Velvet Frequencies: Alternative R&B Mix | Erykah Badu, Jhené Aiko",
+      "seoDescription": "Alternative R&B and neo-soul DJ mix: Erykah Badu, Jhené Aiko, Mariah Carey, Fridayy and more. 27 minutes of warm late-night grooves.",
+      "keywords": [
+        "alternative r&b mix",
+        "neo soul mix",
+        "r&b dj mix",
+        "velvet frequencies",
+        "erykah badu mix",
+        "jhené aiko mix"
+      ],
+      "lengthSeconds": 1653,
+      "uploadDate": "2026-11-27T04:53:02-08:00",
+      "tracklist": [],
+      "related": [
+        "soul-after-dark-rnb-hip-hop-mix",
+        "2000s-rnb-mix",
+        "hip-hop-through-the-years-part-2"
+      ]
+    },
+    {
       "id": "hkdoxklBc-Q",
       "title": "Soul After Dark: R&B & Hip-Hop Mix",
       "genre": "R&B / Hip-Hop",
