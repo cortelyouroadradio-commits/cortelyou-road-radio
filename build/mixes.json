@@ -3,6 +3,115 @@
   "channel": "https://www.youtube.com/@CortelyouRoadRadio",
   "mixes": [
     {
+      "id": "Tf8bLWReWKo",
+      "title": "Reggae Rewind: 90s Reggae & Dancehall Mix",
+      "genre": "Reggae / Dancehall",
+      "blurb": "Fifty-eight minutes of 90s yard business. Mad Cobra and Tony Rebel open, Super Cat, Heavy D and Sanchez set the pace, John Holt brings the lovers rock, then Shabba Ranks, Junior Reid, Capleton and Cutty Ranks turn it up. Nonstop 90s flavor, blended end to end, no dead air.",
+      "chips": [
+        "Super Cat",
+        "Shabba Ranks",
+        "Sanchez",
+        "Heavy D"
+      ],
+      "alt": "Reggae Rewind — 90s reggae and dancehall DJ mix from Cortelyou Road Radio",
+      "dur": "58:41",
+      "slug": "reggae-rewind-90s-reggae-dancehall-mix",
+      "seoTitle": "90s Reggae & Dancehall Mix: Super Cat, Shabba Ranks, Sanchez",
+      "seoDescription": "Reggae Rewind, a 90s reggae and dancehall DJ mix: Super Cat, Shabba Ranks, Sanchez, Heavy D, Capleton and more. 58 minutes, full tracklist.",
+      "keywords": [
+        "90s reggae mix",
+        "90s dancehall mix",
+        "reggae dancehall dj mix",
+        "reggae rewind",
+        "super cat mix",
+        "shabba ranks mix"
+      ],
+      "lengthSeconds": 3521,
+      "uploadDate": "2026-12-16T20:52:43-08:00",
+      "tracklist": [
+        {
+          "t": "00:00",
+          "artist": "Mad Cobra",
+          "title": "Gundelero"
+        },
+        {
+          "t": "03:55",
+          "artist": "Tony Rebel",
+          "title": "War and Crime"
+        },
+        {
+          "t": "06:37",
+          "artist": "Richie Stephens",
+          "title": "My, My, My"
+        },
+        {
+          "t": "09:30",
+          "artist": "Super Cat feat. Heavy D & Frankie Paul",
+          "title": "Big and Ready"
+        },
+        {
+          "t": "12:14",
+          "artist": "Sanchez",
+          "title": "Give It A Chance"
+        },
+        {
+          "t": "14:51",
+          "artist": "Tony Tuff",
+          "title": "Girl I've Got To Get You"
+        },
+        {
+          "t": "17:11",
+          "artist": "Richie Stephens",
+          "title": "Trying To Get To You"
+        },
+        {
+          "t": "21:55",
+          "artist": "John Holt",
+          "title": "A Love I Can Feel"
+        },
+        {
+          "t": "23:48",
+          "artist": "Sanchez",
+          "title": "I Can't Wait"
+        },
+        {
+          "t": "32:25",
+          "artist": "Nitty Gritty",
+          "title": "Ready Done"
+        },
+        {
+          "t": "35:23",
+          "artist": "Shabba Ranks feat. Maxi Priest",
+          "title": "Housecall"
+        },
+        {
+          "t": "38:59",
+          "artist": "Junior Reid",
+          "title": "One Blood"
+        },
+        {
+          "t": "43:51",
+          "artist": "Super Cat",
+          "title": "Don Dada"
+        },
+        {
+          "t": "46:35",
+          "artist": "Capleton",
+          "title": "No. 1 Pon the Look Good Chart"
+        },
+        {
+          "t": "52:38",
+          "artist": "Cutty Ranks & Barrington Levy",
+          "title": "Dance Hall Rock"
+        }
+      ],
+      "related": [
+        "old-school-reggae-mix",
+        "throwback-club-remixes",
+        "hip-hop-through-the-years-part-2"
+      ]
+    },
+    {
       "id": "5lO7H2roamQ",
       "title": "Velvet Frequencies: Alternative R&B Mix",
       "genre": "Alternative R&B",

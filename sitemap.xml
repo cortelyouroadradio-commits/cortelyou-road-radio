@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://cortelyouroadradio.com/mixes</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -59,6 +59,20 @@
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cortelyouroadradio.com/mix/reggae-rewind-90s-reggae-dancehall-mix</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Tf8bLWReWKo/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Reggae Rewind: 90s Reggae &amp; Dancehall Mix</video:title>
+      <video:description>Reggae Rewind, a 90s reggae and dancehall DJ mix: Super Cat, Shabba Ranks, Sanchez, Heavy D, Capleton and more. 58 minutes, full tracklist.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Tf8bLWReWKo</video:player_loc>
+      <video:duration>3521</video:duration>
+      <video:publication_date>2026-12-16T20:52:43-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://cortelyouroadradio.com/mix/velvet-frequencies-alternative-rnb-mix</loc>
